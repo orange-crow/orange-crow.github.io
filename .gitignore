@@ -1,0 +1,22 @@
+# Jekyll
+_site/
+.sass-cache/
+.jekyll-cache/
+.jekyll-metadata
+
+# Bundler / Ruby (local tooling)
+.bundle/
+vendor/bundle/
+
+# Logs & temp
+*.log
+/tmp/
+
+# OS
+.DS_Store
+
+# Editors (optional — remove folder names you don’t use)
+.idea/
+*.swp
+*.swo
+*~

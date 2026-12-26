@@ -2,14 +2,13 @@
 layout: null
 permalink: /
 title: "Orange Crow · Agent 研究与工程实践"
-description: "聚焦智能体的自主求解、多智能体协作与自我改进，记录研究观察与工程实践。"
 ---
 <!doctype html>
 <html lang="zh-CN">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="{{ page.description | escape }}">
+<meta name="description" content="{{ site.description | escape }}">
 <meta name="theme-color" content="#101113">
 <title>{{ page.title | escape }}</title>
 <link rel="alternate" type="application/atom+xml" title="Orange Crow RSS" href="{{ '/feed.xml' | relative_url }}">
@@ -58,7 +57,7 @@ description: "聚焦智能体的自主求解、多智能体协作与自我改进
 </div><p id="filter-status" class="sr-only" role="status" aria-live="polite">显示全部 {{ site.posts | size }} 篇文章</p></section>
 <aside class="note" aria-labelledby="subscribe-title"><div class="note-left"><div class="note-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 4a15 15 0 0 1 15 15M5 10a9 9 0 0 1 9 9"/><circle cx="6" cy="18" r="1.5" fill="currentColor" stroke="none"/></svg></div><div><h2 id="subscribe-title">持续关注 Agent 研究。</h2><p>通过 RSS 订阅，接收新的研究笔记与工程思考。</p></div></div><a class="rss" href="{{ '/feed.xml' | relative_url }}">订阅 RSS <span aria-hidden="true">↗</span></a></aside>
 </main>
-<footer class="footer"><span>© {{ site.time | date: '%Y' }} ORANGE CROW</span><div class="footer-right"><span class="bottom-label">保持好奇，认真构建。</span><a href="https://github.com/orange-crow">GITHUB ↗</a><a href="#">回到顶部 ↑</a></div></footer>
+<footer class="footer"><span>© {{ site.time | date: '%Y' }} ORANGE CROW</span><div class="footer-right"><span class="bottom-label">Agent 研究 · 工程实践</span><a href="https://github.com/orange-crow">GITHUB ↗</a><a href="#">回到顶部 ↑</a></div></footer>
 </div>
 <script>
 const buttons = document.querySelectorAll('[data-filter]');

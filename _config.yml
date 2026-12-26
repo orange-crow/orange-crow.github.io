@@ -1,16 +1,16 @@
 # GitHub Pages + Jekyll
 # https://docs.github.com/en/pages/setting-up-a-github-pages-site-with-jekyll/about-github-pages-and-jekyll
 
-title: "个人博客"
-description: "AI、协作与工程随笔"
+title: "Orange Crow"
+description: "Agent 研究与工程实践：关注智能体的自主求解、多智能体协作与自我改进。"
 lang: zh-CN
 
 # Minima is supported on GitHub Pages without extra Gems.
 theme: minima
 
-# Uncomment and set after you publish the site URL for correct absolute links / SEO.
-# url: "https://<your-username>.github.io"
-# baseurl: "" # use "/repo-name" only for Project Pages sites
+url: "https://orange-crow.github.io"
+baseurl: ""
+github_username: orange-crow
 
 permalink: pretty
 

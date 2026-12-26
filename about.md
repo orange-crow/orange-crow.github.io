@@ -2,6 +2,28 @@
 layout: page
 title: 关于
 permalink: /about/
+description: "关于 Orange Crow：关注 Agent 的自主求解、多智能体协作与自我改进，连接研究问题与工程实践。"
 ---
 
-基于 [GitHub Pages](https://pages.github.com/) 与内置 [Jekyll](https://jekyllrb.com/) 主题搭建的个人博客仓库。文章存放在 `_posts/` 目录，文件名遵循 `YYYY-MM-DD-英文短标题.md` 约定。
+**Orange Crow 是一个聚焦 Agent（智能体）研究与工程实践的个人博客。**
+
+我关心的是：Agent 如何把目标转化为可靠的行动，多个 Agent 如何协作，以及它们能否从反馈中持续改进。这里记录围绕这些问题的论文阅读、技术观察与工程思考。
+
+## 关注的方向
+
+- **自主求解与 Agent 系统**：规划、工具调用、记忆与反馈如何配合，让 Agent 完成长程任务；又该怎样评估它的表现与失败边界。
+- **多智能体与人机协作**：任务如何分工，信息如何共享，结果如何验证；当 Agent 参与软件开发，团队如何对齐目标、上下文与评审标准。
+- **自我改进与演化**：Agent 的策略、工具与运行环境如何迭代，以及我们该如何理解和检验递归自我改进（RSI）的研究进展。
+
+## 这里会写些什么
+
+文章主要沿着两条线展开：一条是研究梳理，追问方法解决了什么问题、证据支持到哪里；另一条是工程思考，关注这些方法进入真实工作流程后，会遇到哪些约束与协作问题。
+
+写作时，我希望把已有成果、个人判断和仍待验证的问题讲清楚。研究笔记也会有局限，欢迎带着具体问题、不同证据和实践经验来交流。
+
+## 从这里开始
+
+- [从自主求解到递归自我改进：RSI 研究究竟走到了哪一步？]({{ '/research/rsi-review/' | relative_url }})：梳理 Agent 自进化研究的成果、争议与研究机会。
+- [AI 时代的真正瓶颈：从「写代码」到「团队对齐」]({{ '/agent-collaboration/2026/05/06/ai-coding-alignment-bottleneck/' | relative_url }})：从 AI 辅助编程出发，讨论协作、上下文与目标对齐。
+
+你可以[返回首页]({{ '/' | relative_url }})浏览文章，通过 [RSS]({{ '/feed.xml' | relative_url }}) 订阅更新，或在 [GitHub](https://github.com/orange-crow/orange-crow.github.io/issues) 提出问题与勘误。

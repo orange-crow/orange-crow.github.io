@@ -1,0 +1,81 @@
+---
+layout: null
+permalink: /
+title: "Orange Crow · Agent 研究与工程实践"
+description: "聚焦智能体的自主求解、多智能体协作与自我改进，记录研究观察与工程实践。"
+---
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="{{ page.description | escape }}">
+<meta name="theme-color" content="#101113">
+<title>{{ page.title | escape }}</title>
+<link rel="alternate" type="application/atom+xml" title="Orange Crow RSS" href="{{ '/feed.xml' | relative_url }}">
+<style>
+:root{color-scheme:dark;--bg:#101113;--panel:#17191c;--text:#eeeae4;--muted:#a0a1a5;--line:#303136;--orange:#ff884d;--mono:ui-monospace,SFMono-Regular,Consolas,monospace}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:32px}body{margin:0;background:var(--bg);color:var(--text);font-family:Inter,-apple-system,BlinkMacSystemFont,"Segoe UI","PingFang SC","Microsoft YaHei",sans-serif;-webkit-font-smoothing:antialiased}a{color:inherit;text-decoration:none}button{font:inherit}a,button{touch-action:manipulation}a:focus-visible,button:focus-visible{outline:2px solid var(--orange);outline-offset:6px}a:hover{color:var(--orange)}::selection{background:#ff884d;color:#101113}.container{width:min(1160px,calc(100% - 96px));margin:auto}.skip{position:absolute;left:24px;top:-70px;padding:12px;background:var(--orange);color:#111;z-index:9}.skip:focus{top:12px}.header{height:100px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{display:flex;align-items:center;gap:12px;font-size:18px;letter-spacing:-.5px;font-weight:700}.brand svg{width:33px;height:33px}.nav{display:flex;gap:32px;align-items:center;font-size:13px}.nav .current{color:var(--orange)}.nav .external{color:var(--muted);border-left:1px solid var(--line);padding-left:30px}.hero{display:grid;grid-template-columns:1.15fr 1fr;align-items:center;min-height:485px;position:relative;padding:60px 0 56px;gap:24px}.eyebrow{font:11px var(--mono);letter-spacing:2px;color:var(--muted);display:flex;align-items:center;gap:10px}.dot{height:6px;width:6px;border-radius:50%;background:var(--orange);box-shadow:0 0 12px #ff884d44}.hero h1{font-size:clamp(38px,4.3vw,58px);line-height:1.35;letter-spacing:-2px;font-weight:650;margin:25px 0 20px}.hero h1 span{color:var(--orange)}.intro{color:var(--muted);font-size:14px;line-height:1.95;margin:0;max-width:450px}.hero-links{display:flex;align-items:center;gap:27px;margin-top:32px;font-size:13px}.primary{background:var(--orange);color:#17120f;display:inline-flex;align-items:center;gap:25px;padding:13px 18px;border:1px solid var(--orange);border-radius:4px;font-weight:600;transition:background .2s}.primary:hover{color:#111;background:#ffa573}.quiet{color:#c0c0c3}.art{position:relative;min-width:0}.art svg{width:100%;height:auto;display:block}.art-caption{display:flex;justify-content:space-between;font:9px var(--mono);letter-spacing:1.2px;color:#84868d;padding:0 24px}.topics{display:flex;gap:26px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:19px 0;color:#a8a9af;font:11px var(--mono);letter-spacing:.5px;align-items:center}.topics .label{color:#70737a;margin-right:auto}.topics span:not(.label)::before{content:"/";color:var(--orange);margin-right:10px}.writing{padding:51px 0 65px}.section-heading{display:flex;justify-content:space-between;align-items:center;margin-bottom:28px}.section-heading h2{font-size:22px;font-weight:550;margin:0;letter-spacing:-.5px}.section-heading h2 small{font:11px var(--mono);color:var(--muted);margin-left:14px;letter-spacing:0}.filters{display:flex;gap:6px}.filters button{border:1px solid transparent;color:var(--muted);background:transparent;border-radius:4px;padding:7px 12px;font-size:12px;cursor:pointer}.filters button[aria-pressed="true"]{border-color:#45403b;color:var(--orange);background:#25201d}.filters button:hover{color:var(--text)}.posts{display:grid;grid-template-columns:1.23fr 1fr;gap:20px}.post{border:1px solid var(--line);border-radius:7px;background:linear-gradient(125deg,#1b1d20,#151619);padding:29px 30px 24px;display:flex;flex-direction:column;min-height:285px;position:relative;transition:border-color .2s,transform .2s}.post:hover{border-color:#806047;transform:translateY(-3px)}.post[hidden]{display:none}.post-top{display:flex;justify-content:space-between;align-items:center;margin-bottom:23px}.category{font:10px var(--mono);letter-spacing:1px;color:var(--orange)}.date{font:11px var(--mono);color:var(--muted)}.post h3{font-size:23px;line-height:1.6;font-weight:550;letter-spacing:-.4px;margin:0 0 12px;max-width:450px}.post h3 a::after{content:"";position:absolute;inset:0;border-radius:7px}.post p{font-size:13px;line-height:1.9;color:var(--muted);margin:0 0 25px}.post-bottom{margin-top:auto;display:flex;align-items:center;justify-content:space-between;font:10px var(--mono);color:#94969d}.tags{display:flex;gap:12px}.read{font-size:18px;color:var(--orange)}.note{display:grid;grid-template-columns:1fr auto;align-items:center;gap:30px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:33px 0}.note-left{display:flex;align-items:center;gap:20px}.note-icon{width:44px;height:44px;display:grid;place-items:center;border:1px solid #3d342d;color:var(--orange);border-radius:8px;background:#211d1a;font:20px var(--mono)}.note h2{font-weight:500;font-size:16px;margin:0 0 7px}.note p{font-size:12px;color:var(--muted);margin:0;line-height:1.8}.rss{font:12px var(--mono);padding:11px 15px;border:1px solid #45464b;border-radius:4px;white-space:nowrap}.footer{padding:29px 0 34px;display:flex;justify-content:space-between;gap:20px;font:10px var(--mono);color:#8c8e94}.footer-right{display:flex;gap:24px}.bottom-label{color:#b2b2b5}.status{font:11px var(--mono);color:var(--muted);margin:18px 0 0}.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);white-space:nowrap;border:0}
+@media(min-width:1450px){.hero{min-height:520px}}@media(max-width:800px){.container{width:calc(100% - 48px)}.hero{grid-template-columns:1fr 0.8fr;min-height:430px}.hero h1{font-size:38px}.art-caption{font-size:7px;padding:0}.posts{grid-template-columns:1fr 1fr}.post{padding:23px}.post h3{font-size:19px}.topics{gap:16px}.nav{gap:22px}}@media(max-width:600px){.container{width:calc(100% - 40px)}.header{height:80px}.brand{font-size:16px;gap:8px}.brand svg{width:28px}.nav{gap:18px;font-size:12px}.nav .external{display:none}.hero{grid-template-columns:1fr;gap:15px;padding:44px 0 28px}.hero h1{font-size:40px;letter-spacing:-1.5px}.intro{font-size:13px}.art{width:90%;max-width:340px;margin:0 auto}.art svg{margin-top:-12px}.hero-links{margin-top:25px}.topics{flex-wrap:wrap;gap:14px;font-size:9px;padding:16px 0}.topics .label{display:none}.writing{padding:34px 0 36px}.section-heading{align-items:flex-start;gap:20px;flex-direction:column;margin-bottom:20px}.section-heading h2{font-size:21px}.filters{margin-left:-10px}.posts{grid-template-columns:1fr}.post{min-height:265px;padding:25px}.post h3{font-size:22px}.note{grid-template-columns:1fr;gap:22px;padding:26px 0}.rss{justify-self:start;margin-left:64px}.footer{font-size:9px;flex-direction:column;gap:16px}.footer-right{justify-content:space-between}.art-caption{font-size:8px}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+.section-heading{gap:20px;flex-wrap:wrap}.filters{flex-wrap:wrap}.post-top{gap:12px;align-items:baseline}.date{flex-shrink:0}.category{line-height:1.6;overflow-wrap:anywhere}.tags{flex-wrap:wrap;line-height:1.7;overflow-wrap:anywhere}.post h3{overflow-wrap:anywhere}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">跳转至内容</a>
+<div class="container">
+<header class="header">
+<a class="brand" href="#" aria-label="Orange Crow 首页"><svg viewBox="0 0 40 40" fill="none" aria-hidden="true"><path d="M7 29 11 15 21 8 29 12 36 20 28 20 25 29 17 32Z" fill="#ff884d"/><path d="m11 15 12 7-6 10M23 22l6-10" stroke="#101113" stroke-width="1.5"/><circle cx="26" cy="15" r="1.6" fill="#101113"/><path d="m11 24-6 9 12-1" fill="#ff884d"/></svg>Orange Crow<span style="color:var(--orange)">.</span></a>
+<nav class="nav" aria-label="主导航"><a class="current" href="#writing">文章</a><a href="{{ '/about/' | relative_url }}">关于</a><a class="external" href="https://github.com/orange-crow">GitHub ↗</a></nav>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+<div><div class="eyebrow"><span class="dot"></span> AGENT RESEARCH & ENGINEERING</div><h1 id="hero-title"><span>Agent 研究，</span><br>从自主到协作。</h1><p class="intro">聚焦智能体的自主求解、多智能体协作与自我改进。<br>从研究进展到工程实践，探索 Agent 的能力与边界。</p><div class="hero-links"><a class="primary" href="#writing">阅读文章 <span aria-hidden="true">↗</span></a><a class="quiet" href="{{ '/about/' | relative_url }}">关于这个博客 <span aria-hidden="true">→</span></a></div></div>
+<div class="art"><svg viewBox="0 0 480 350" role="img" aria-label="Agent 研究示意图：规划、工具使用、记忆与评估相互连接"><defs><pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r=".65" fill="#404248"/></pattern><radialGradient id="glow"><stop stop-color="#ff884d" stop-opacity=".14"/><stop offset="1" stop-color="#ff884d" stop-opacity="0"/></radialGradient></defs><rect x="12" y="12" width="456" height="320" fill="url(#grid)"/><circle cx="246" cy="172" r="150" fill="url(#glow)"/><g fill="none" stroke="#393a3e"><circle cx="246" cy="172" r="124"/><circle cx="246" cy="172" r="83" stroke-dasharray="3 7"/><ellipse cx="246" cy="172" rx="162" ry="64" transform="rotate(-30 246 172)"/><ellipse cx="246" cy="172" rx="57" ry="133" transform="rotate(-36 246 172)"/><path d="M68 172h356M246 25v293" stroke-dasharray="2 6"/></g><g stroke="#8e5436" stroke-width="1" fill="none"><path d="m139 108 107 64 90-73-21 159-69-86-53 89-54-153 176 150M139 108l197-9M193 261l143-162"/><path d="m246 172 128 22" stroke="#ff884d"/></g><g fill="#101113" stroke="#bf744b" stroke-width="1.5"><circle cx="139" cy="108" r="6"/><circle cx="336" cy="99" r="5"/><circle cx="315" cy="258" r="6"/><circle cx="193" cy="261" r="5"/></g><circle cx="374" cy="194" r="4" fill="#ff884d"/><circle cx="246" cy="172" r="23" stroke="#ff884d" stroke-opacity=".25" fill="#ff884d" fill-opacity=".04"/><circle cx="246" cy="172" r="12" fill="#ff884d"/><path d="m241 172 4 4 6-8" stroke="#161616" stroke-width="1.5" fill="none"/><g font-family="monospace" font-size="9" fill="#9a9a9f"><text x="98" y="91">PLANNING</text><text x="345" y="88">TOOL USE</text><text x="319" y="281">EVALUATION</text><text x="133" y="286">MEMORY</text></g><g stroke="#76777c"><path d="M14 29V14h15M452 14h15v15M14 307v15h15M452 322h15v-15"/></g><text x="25" y="40" fill="#777980" font-family="monospace" font-size="8">FIG. 01 / AGENT SYSTEM</text></svg><div class="art-caption"><span>PLAN → ACT → EVALUATE</span><span>OC / 001</span></div></div>
+</section>
+<div class="topics" aria-label="博客主题"><span class="label">EXPLORING</span><span>AGENT RESEARCH</span><span>MULTI-AGENT SYSTEMS</span><span>SELF-IMPROVEMENT</span></div>
+<section id="writing" class="writing" aria-labelledby="writing-title"><div class="section-heading"><h2 id="writing-title">研究与实践 <small>/ FIELD NOTES</small></h2><div class="filters" role="group" aria-label="按文章主题筛选">
+<button type="button" data-filter="" data-all="true" aria-pressed="true">全部 <span aria-hidden="true">{{ site.posts | size }}</span></button>
+{% for category in site.categories %}
+  {% assign category_name = category[0] %}
+  {% capture category_label %}{% case category_name %}{% when 'research' %}Agent 研究{% when 'agent-collaboration' %}协作与工程{% else %}{{ category_name }}{% endcase %}{% endcapture %}
+  <button type="button" data-filter="{{ category_name | escape }}" aria-pressed="false">{{ category_label | strip | escape }} <span aria-hidden="true">{{ category[1] | size }}</span></button>
+{% endfor %}
+</div></div>
+<div class="posts">
+{% for post in site.posts %}
+  {% assign first_category = post.categories | first %}
+  {% capture category_label %}{% case first_category %}{% when 'research' %}Agent 研究{% when 'agent-collaboration' %}协作与工程{% when nil %}随笔{% else %}{{ first_category }}{% endcase %}{% endcapture %}
+  {% assign summary = post.description | default: post.excerpt %}
+  <article class="post" data-categories="{{ post.categories | jsonify | escape }}">
+    <div class="post-top"><span class="category">{{ forloop.index }} / {{ category_label | strip | escape }}</span><time class="date" datetime="{{ post.date | date_to_xmlschema }}">{{ post.date | date: '%Y.%m.%d' }}</time></div>
+    <h3><a href="{{ post.url | relative_url }}">{{ post.title | escape }}</a></h3>
+    <p>{{ summary | strip_html | normalize_whitespace | truncate: 110 | escape }}</p>
+    <div class="post-bottom"><span class="tags">{% for tag in post.tags limit: 3 %}<span># {{ tag | escape }}</span>{% endfor %}</span><span class="read" aria-hidden="true">↗</span></div>
+  </article>
+{% else %}
+  <p class="intro">研究笔记整理中，欢迎通过 RSS 订阅后续更新。</p>
+{% endfor %}
+</div><p id="filter-status" class="sr-only" role="status" aria-live="polite">显示全部 {{ site.posts | size }} 篇文章</p></section>
+<aside class="note" aria-labelledby="subscribe-title"><div class="note-left"><div class="note-icon" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M5 4a15 15 0 0 1 15 15M5 10a9 9 0 0 1 9 9"/><circle cx="6" cy="18" r="1.5" fill="currentColor" stroke="none"/></svg></div><div><h2 id="subscribe-title">持续关注 Agent 研究。</h2><p>通过 RSS 订阅，接收新的研究笔记与工程思考。</p></div></div><a class="rss" href="{{ '/feed.xml' | relative_url }}">订阅 RSS <span aria-hidden="true">↗</span></a></aside>
+</main>
+<footer class="footer"><span>© {{ site.time | date: '%Y' }} ORANGE CROW</span><div class="footer-right"><span class="bottom-label">保持好奇，认真构建。</span><a href="https://github.com/orange-crow">GITHUB ↗</a><a href="#">回到顶部 ↑</a></div></footer>
+</div>
+<script>
+const buttons = document.querySelectorAll('[data-filter]');
+const posts = [...document.querySelectorAll('[data-categories]')].map(element => ({
+  element,
+  categories: JSON.parse(element.dataset.categories)
+}));
+buttons.forEach(button => button.addEventListener('click', () => {
+  const showAll = button.dataset.all === 'true';
+  buttons.forEach(item => item.setAttribute('aria-pressed', String(item === button)));
+  let visible = 0;
+  posts.forEach(({ element, categories }) => {
+    element.hidden = !showAll && !categories.includes(button.dataset.filter);
+    if (!element.hidden) visible++;
+  });
+  document.getElementById('filter-status').textContent = `显示 ${visible} 篇文章`;
+}));
+</script>
+</body>
+</html>
